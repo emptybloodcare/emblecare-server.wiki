@@ -1,1 +1,11 @@
-Welcome to the emptybloodcare-server wiki!
+* EmbleCare API
+
+### API
+
+- **회원**
+  - [로그인]
+  - [회원가입]
+- **측정화면**
+  - [측정하기]
+  - [측정결과]
+  - [측정결과리스트]
