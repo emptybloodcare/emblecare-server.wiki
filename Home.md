@@ -3,7 +3,7 @@
 ### API
 
 - **회원**
-  - [로그인]
+  - [로그인](https://github.com/emptybloodcare/emblecare-server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
   - [회원가입]
 - **측정화면**
   - [측정하기]
