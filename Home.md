@@ -1,4 +1,4 @@
-# EmbleCare API
+https://github.com/emptybloodcare/emblecare-server/wiki/_new# EmbleCare API
 
 ### API
 
@@ -11,3 +11,4 @@
   - [측정하기 클릭](https://github.com/emptybloodcare/emblecare-server/wiki/%EC%B8%A1%EC%A0%95%ED%95%98%EA%B8%B0-%ED%81%B4%EB%A6%AD)
 - **메인화면**
   - [날씨](https://github.com/emptybloodcare/emblecare-server/wiki/%EB%82%A0%EC%94%A8)
+  - [메인화면](https://github.com/emptybloodcare/emblecare-server/wiki/메인화면)
